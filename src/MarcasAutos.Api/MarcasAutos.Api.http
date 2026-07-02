@@ -1,0 +1,10 @@
+@MarcasAutos.Api_HostAddress = http://localhost:5080
+
+GET {{MarcasAutos.Api_HostAddress}}/api/MarcasAutos
+Accept: application/json
+
+###
+
+GET {{MarcasAutos.Api_HostAddress}}/health
+
+###

@@ -1,0 +1,21 @@
+## .NET build results
+**/bin/
+**/obj/
+**/TestResults/
+coverage/
+*.coverage
+
+## IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+## Local configuration and logs
+appsettings.Local.json
+*.log
+
+## Operating system
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/TestResults/
+coverage/
+*.coverage
+.git/
+.gitignore
+.vs/
+.vscode/
+README.md

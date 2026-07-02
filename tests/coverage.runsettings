@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <CodeCoverage>
+    <ModulePaths>
+      <Exclude>
+        <ModulePath>.*[\\/]MarcasAutos\.Api\.Tests\.dll$</ModulePath>
+      </Exclude>
+    </ModulePaths>
+    <Functions>
+      <Exclude>
+        <Function>^Microsoft\.AspNetCore\.OpenApi\.Generated\..*</Function>
+        <Function>^System\.Runtime\.CompilerServices\..*OpenApi.*</Function>
+      </Exclude>
+    </Functions>
+    <Attributes>
+      <Exclude>
+        <Attribute>^System\.CodeDom\.Compiler\.GeneratedCodeAttribute$</Attribute>
+        <Attribute>^System\.Diagnostics\.CodeAnalysis\.ExcludeFromCodeCoverageAttribute$</Attribute>
+      </Exclude>
+    </Attributes>
+    <Sources>
+      <Exclude>
+        <Source>.*[\\/]Persistence[\\/]Migrations[\\/].*</Source>
+        <Source>.*[\\/]Program\.cs$</Source>
+        <Source>.*OpenApiXmlCommentSupport_generated.*</Source>
+      </Exclude>
+    </Sources>
+  </CodeCoverage>
+</Configuration>

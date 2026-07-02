@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MarcasAutos.Api/MarcasAutos.Api.csproj" />
+    <Project Path="src/MarcasAutos.Application/MarcasAutos.Application.csproj" />
+    <Project Path="src/MarcasAutos.Domain/MarcasAutos.Domain.csproj" />
+    <Project Path="src/MarcasAutos.Infrastructure/MarcasAutos.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MarcasAutos.Api.Tests/MarcasAutos.Api.Tests.csproj" />
+  </Folder>
+</Solution>
